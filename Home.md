@@ -9,12 +9,12 @@ Welcome to the DigitalPot_MCP41010 wiki!
   (0-255).  Note there is only one channel on the MCP41010, so P1 in the
   command summary table below is ignored.
   
-  C1  C0  Command  Command Summary
-  --  --  -------  --------------------------------------------------------
-   0   0  None     No command executed
-   0   1  Write    Write the date contained in Data Byte to the pot
-   1   0  Shutdown Enter shutdown mode.  Data Byte does not matter
-   1   1  None     No command executed
+|   C1  C0  Command  Command Summary
+|   --  --  -------  --------------------------------------------------------
+|    0   0  None     No command executed
+|    0   1  Write    Write the date contained in Data Byte to the pot
+|    1   0  Shutdown Enter shutdown mode.  Data Byte does not matter
+|    1   1  None     No command executed
    
   P1  P0  Potentiometer Selections
   --  --  ------------------------------------------------------------------
